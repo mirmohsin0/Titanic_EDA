@@ -1,4 +1,4 @@
-cat > README.md << 'EOF'
+
 
 # Titanic Survival Analysis: EDA and Feature Engineering
 
